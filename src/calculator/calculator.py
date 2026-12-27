@@ -90,5 +90,7 @@ class Calculator:
             InvalidInputException: If any input is outside valid range
             ValueError: If b is zero
         """
+        if b == 0:
+            raise ValueError("Cannot divide by zero")
         return a % b
 
